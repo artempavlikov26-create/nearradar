@@ -1,0 +1,15 @@
+{
+  "schemaVersion": 1,
+  "id": "nearradar",
+  "version": "1.0.0",
+  "name": "Near Radar",
+  "description": "Автообнаружение игроков в радиусе 5000 или 10000 блоков",
+  "environment": "*",
+  "entrypoints": { "main": ["com.example.nearradar.NearRadar"], "client": ["com.example.nearradar.NearRadarClient"] },
+  "depends": {
+    "fabricloader": ">=0.18.0",
+    "minecraft": "1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
